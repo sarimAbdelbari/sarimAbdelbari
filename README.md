@@ -1,13 +1,13 @@
 <div align="center">
 
-# Sarim Abdelbari Kerroucha
-
-**Full-Stack Software Engineer · Backend Systems · Digital Products**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A0f0c29%2C50%3A302b63%2C100%3A24243e&height=180&section=header&text=Sarim%20Abdelbari%20Kerroucha&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Full-Stack%20Software%20Engineer%20%7C%20Backend%20Systems%20%7C%20Digital%20Products&descAlignY=68&descAlign=50&descSize=14" width="100%" alt="Sarim Abdelbari Kerroucha — Full-Stack Software Engineer | Backend Systems | Digital Products" />
 
 I design and build software that solves real business problems, from production management and digital commerce to developer tools.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f0c29?style=for-the-badge&logo=firefox&logoColor=white)](https://sarimabdelbari.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kerroucha-abdelbari-sarim/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarimAbdelbari)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SarimAbdelbari)
 
 Based in Algeria · Open to remote opportunities and freelance collaborations
 
@@ -15,7 +15,7 @@ Based in Algeria · Open to remote opportunities and freelance collaborations
 
 ---
 
-## About me
+## 👨‍💻 About Me
 
 I'm a full-stack software engineer with more than two years of professional experience working on production applications, enterprise systems and independent digital products.
 
@@ -28,7 +28,7 @@ I enjoy understanding how a business works, turning its requirements into a prac
 
 B.Sc. in Computer Science, Université Djillali Liabès (2020–2023).
 
-## Selected work
+## 🚀 Selected Work
 
 ### Paradise Game DZ
 
@@ -116,7 +116,7 @@ The product is evolving towards real-world database examples and integrations.
 | [VitaLife Medical DZ](https://vitalife-medical.dz/) | Responsive medical products showcase |
 | [SamFix](https://samfix.netlify.app/) | Smartphone and smartwatch repair services website |
 
-## Technical toolkit
+## 🛠️ Technical Toolkit
 
 **Frontend**
 
@@ -146,7 +146,7 @@ The product is evolving towards real-world database examples and integrations.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_R2-f38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## GitHub activity
+## 📊 GitHub Activity
 
 <p align="center">
   <img height="160" src="./profile/stats.svg" alt="GitHub Stats" />
@@ -162,3 +162,5 @@ Interested in building reliable products and solving meaningful engineering chal
 [Portfolio](https://sarimabdelbari.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/kerroucha-abdelbari-sarim/) · [Fikrat DZ Tech](https://fikratdz.tech/en)
 
 </div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=40&section=footer" width="100%" alt="" />
+
